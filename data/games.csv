@@ -1,0 +1,31 @@
+game_id,name,category,complexity,duration_minutes,min_players,max_players,year
+1,Pandemic,Party Game,1.9,90,2,6,2012
+2,Catan,Familial,3.1,90,2,6,2020
+3,Ticket to Ride,Gestion,1.8,60,1,5,2015
+4,Carcassonne,Placement d'ouvriers,2.4,150,2,6,2012
+5,Azul,Familial,2.6,45,2,8,2017
+6,7 Wonders,Expert,2.3,90,2,5,2012
+7,Splendor,Coopératif,4.5,180,1,8,2011
+8,Dominion,Deck Building,4.3,120,3,4,2015
+9,Terraforming Mars,Familial,4.3,120,2,6,2015
+10,Wingspan,Contrôle de territoire,4.2,45,2,6,2012
+11,Gloomhaven,Contrôle de territoire,3.9,45,2,6,2014
+12,Spirit Island,Expert,3.1,90,2,6,2021
+13,Brass Birmingham,Stratégie,2.5,150,2,5,2024
+14,Root,Party Game,2.5,45,3,6,2023
+15,Scythe,Coopératif,2.8,30,2,6,2023
+16,Ark Nova,Contrôle de territoire,2.3,150,2,6,2018
+17,Everdell,Deck Building,3.9,120,1,5,2010
+18,Cascadia,Expert,2.6,90,2,4,2014
+19,Lost Ruins of Arnak,Coopératif,2.0,60,2,6,2016
+20,Dune Imperium,Familial,4.0,45,2,6,2012
+21,Marvel Champions,Gestion,3.5,180,3,4,2023
+22,Flamme Rouge,Expert,3.7,30,1,6,2023
+23,Viticulture,Stratégie,3.0,60,2,6,2020
+24,Puerto Rico,Party Game,4.3,30,2,6,2023
+25,Agricola,Gestion,3.7,90,1,6,2021
+26,Power Grid,Familial,3.2,30,3,6,2017
+27,El Grande,Coopératif,2.9,60,3,6,2010
+28,Tigris & Euphrates,Stratégie,4.2,45,2,6,2024
+29,Ra,Gestion,3.9,180,2,6,2015
+30,Kingdomino,Stratégie,3.9,60,2,8,2013
