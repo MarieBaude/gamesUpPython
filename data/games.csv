@@ -1,31 +1,31 @@
 game_id,name,category,complexity,duration_minutes,min_players,max_players,year
-1,Pandemic,Party Game,1.9,90,2,6,2012
-2,Catan,Familial,3.1,90,2,6,2020
-3,Ticket to Ride,Gestion,1.8,60,1,5,2015
-4,Carcassonne,Placement d'ouvriers,2.4,150,2,6,2012
-5,Azul,Familial,2.6,45,2,8,2017
-6,7 Wonders,Expert,2.3,90,2,5,2012
-7,Splendor,Coopératif,4.5,180,1,8,2011
-8,Dominion,Deck Building,4.3,120,3,4,2015
-9,Terraforming Mars,Familial,4.3,120,2,6,2015
-10,Wingspan,Contrôle de territoire,4.2,45,2,6,2012
-11,Gloomhaven,Contrôle de territoire,3.9,45,2,6,2014
-12,Spirit Island,Expert,3.1,90,2,6,2021
-13,Brass Birmingham,Stratégie,2.5,150,2,5,2024
-14,Root,Party Game,2.5,45,3,6,2023
-15,Scythe,Coopératif,2.8,30,2,6,2023
-16,Ark Nova,Contrôle de territoire,2.3,150,2,6,2018
-17,Everdell,Deck Building,3.9,120,1,5,2010
-18,Cascadia,Expert,2.6,90,2,4,2014
-19,Lost Ruins of Arnak,Coopératif,2.0,60,2,6,2016
-20,Dune Imperium,Familial,4.0,45,2,6,2012
-21,Marvel Champions,Gestion,3.5,180,3,4,2023
-22,Flamme Rouge,Expert,3.7,30,1,6,2023
-23,Viticulture,Stratégie,3.0,60,2,6,2020
-24,Puerto Rico,Party Game,4.3,30,2,6,2023
-25,Agricola,Gestion,3.7,90,1,6,2021
-26,Power Grid,Familial,3.2,30,3,6,2017
-27,El Grande,Coopératif,2.9,60,3,6,2010
-28,Tigris & Euphrates,Stratégie,4.2,45,2,6,2024
-29,Ra,Gestion,3.9,180,2,6,2015
-30,Kingdomino,Stratégie,3.9,60,2,8,2013
+1,Pandemic,Stratégie,2.9,120,2,5,2019
+2,Catan,Stratégie,2.3,180,1,6,2017
+3,Ticket to Ride,Coopératif,3.4,120,1,6,2016
+4,Carcassonne,Coopératif,4.0,150,2,5,2020
+5,Azul,Expert,1.9,90,3,6,2016
+6,7 Wonders,Stratégie,1.8,90,2,4,2015
+7,Splendor,Expert,1.7,45,1,5,2020
+8,Dominion,Coopératif,2.5,90,1,5,2021
+9,Terraforming Mars,Placement d'ouvriers,2.6,60,2,5,2022
+10,Wingspan,Coopératif,1.8,45,3,5,2014
+11,Gloomhaven,Familial,2.9,180,2,4,2022
+12,Spirit Island,Familial,4.0,90,2,6,2022
+13,Brass Birmingham,Contrôle de territoire,2.9,150,1,6,2019
+14,Root,Coopératif,3.2,60,2,5,2012
+15,Scythe,Gestion,3.5,30,2,4,2016
+16,Ark Nova,Familial,3.2,150,2,6,2023
+17,Everdell,Contrôle de territoire,4.4,30,2,5,2015
+18,Cascadia,Contrôle de territoire,2.6,180,2,6,2019
+19,Lost Ruins of Arnak,Placement d'ouvriers,2.3,90,1,4,2016
+20,Dune Imperium,Gestion,4.1,180,3,8,2024
+21,Marvel Champions,Coopératif,3.9,180,2,6,2018
+22,Flamme Rouge,Stratégie,4.1,90,2,5,2015
+23,Viticulture,Party Game,3.1,45,2,6,2019
+24,Puerto Rico,Coopératif,3.6,60,2,8,2014
+25,Agricola,Gestion,4.2,150,2,5,2022
+26,Power Grid,Expert,2.1,30,1,6,2012
+27,El Grande,Contrôle de territoire,1.6,150,2,4,2015
+28,Tigris & Euphrates,Contrôle de territoire,3.3,180,1,6,2016
+29,Ra,Contrôle de territoire,3.1,150,2,8,2010
+30,Kingdomino,Party Game,4.3,60,3,4,2023
